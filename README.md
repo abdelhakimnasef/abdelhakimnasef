@@ -4,10 +4,10 @@ Software engineer and web systems designer. I build the web systems a company ru
 
 ## What I build
 
-- **Bilingual WordPress platforms** — Arabic/English corporate sites on Elementor, with templates editors can keep using after I hand them over.
-- **Search and measurement** — technical SEO, schema, and conversion tracking through Tag Manager and Search Console, reported in terms of leads rather than pageviews.
-- **Marketing email** — Mailchimp campaign systems: bilingual builds, audience segmentation, list hygiene.
-- **Content automation** — scripted video rendering and scheduled publishing across platforms, for channels I run.
+- **Bilingual WordPress platforms.** Arabic/English corporate sites on Elementor, with templates editors can keep using after I hand them over.
+- **Search and measurement.** Technical SEO, schema, and conversion tracking through Tag Manager and Search Console, reported in terms of leads rather than pageviews.
+- **Marketing email.** Mailchimp campaign systems: bilingual builds, audience segmentation, list hygiene.
+- **Content automation.** Scripted video rendering and scheduled publishing across platforms, for channels I run.
 
 ## Core stack
 
