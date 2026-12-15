@@ -1,21 +1,25 @@
-# AbdelHakim Nasef
+![AbdelHakim Nasef, software engineer and web systems designer](assets/banner.svg)
 
-Software engineer and web systems designer. I build the web systems a company runs on: the sites, the email, and the measurement behind them.
+Software engineer and web systems designer in Cairo. I build the sites a company runs on, the email that goes out from them, and the tracking that proves what they earn.
 
 ## What I build
 
-- **Bilingual WordPress platforms.** Arabic/English corporate sites on Elementor, with templates editors can keep using after I hand them over.
-- **Search and measurement.** Technical SEO, schema, and conversion tracking through Tag Manager and Search Console, reported in terms of leads rather than pageviews.
-- **Marketing email.** Mailchimp campaign systems: bilingual builds, audience segmentation, list hygiene.
-- **Content automation.** Scripted video rendering and scheduled publishing across platforms, for channels I run.
-
-## Core stack
-
-WordPress · Elementor · Rank Math SEO · Mailchimp · Google Tag Manager · Google Search Console · Docker · Git and GitHub
+- **Bilingual WordPress platforms.** Arabic and English sites on one editorial workflow, so translated pages do not drift.
+- **Elementor template systems.** Pages a marketing team can ship without breaking layout, SEO, or speed.
+- **Search and measurement.** Schema, technical SEO, and Tag Manager conversion tracking, reported as leads rather than pageviews.
+- **Email and automation.** Mailchimp campaigns that reach the inbox, plus video and publishing pipelines for my own channels.
 
 ## Selected work
 
-- Corporate WordPress builds: bilingual Arabic/English sites, custom Elementor templates, schema and mobile performance work.
-- Mailchimp systems: bilingual campaign and welcome-email builds, audience cleanup, deliverability fixes.
-- Automated content pipeline: video rendering and multi-platform publishing on a schedule.
-- Analytics setup: Tag Manager and Search Console tracking wired to the questions the business actually asks.
+- Three corporate sites in Arabic and English, one template system, Rank Math SEO, steady publishing.
+- Mailchimp campaign and welcome-email builds for several product audiences, with list hygiene before each send.
+- Conversion tracking across those sites that ties traffic to quote requests.
+- Automated video rendering and scheduled multi-platform publishing for the channels I run.
+
+## Stack
+
+WordPress · Elementor · Rank Math SEO · Mailchimp · Google Tag Manager · Google Search Console · GitHub
+
+## Now
+
+Automating the path from a daily tech brief to a finished video and scheduled posts.
